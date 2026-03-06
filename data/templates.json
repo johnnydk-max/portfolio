@@ -1,0 +1,26 @@
+﻿[
+  {
+    "title": "깔끔 모던형 (워드프레스)",
+    "description": "컨설팅 / 서비스 홈페이지 - 5페이지 구조",
+    "image": "images/modern.jpg",
+    "url": "https://blueweekend.mycafe24.com/"
+  },
+  {
+    "title": "강사 랜딩형 (워드프레스)",
+    "description": "교육 / 마케팅 랜딩페이지 -5섹션 구조",
+    "image": "images/academy.jpg",
+    "url": "https://blueweekend.mycafe24.com/landing/"
+  },
+  {
+    "title": "브랜드 쇼케이스형",
+    "description": "제품 소개 / 브랜드 포트폴리오- 5섹션 구조",
+    "image": "images/interior.jpg",
+    "url": "https://interior-website-dk.web.app/"
+  },
+  {
+    "title": "신뢰형 서비스형",
+    "description": "의료기관 / 전문 서비스 사이트- 5페이지 구조",
+    "image": "images/medical.jpg",
+    "url": "https://johnnydk-max.github.io/5pages-web/index.html"
+  }
+]

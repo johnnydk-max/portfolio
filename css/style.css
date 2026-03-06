@@ -1,0 +1,141 @@
+﻿:root {
+  --bg: #ffffff;
+  --text: #1a1f2c;
+  --muted: #5f6b7a;
+  --card-border: #e8edf4;
+  --accent: #1463ff;
+  --accent-hover: #0f4fcd;
+  --shadow: 0 8px 24px rgba(20, 45, 90, 0.08);
+  --shadow-hover: 0 14px 28px rgba(20, 45, 90, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  text-align: center;
+}
+
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 72px 0 36px;
+  border-bottom: 1px solid #f0f3f8;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+}
+
+.portfolio {
+  padding: 36px 0 72px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #eef3fb;
+  display: block;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-title {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.card-desc {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.demo-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.demo-btn:hover {
+  background: var(--accent-hover);
+}
+
+.status {
+  margin-top: 14px;
+  color: #7a8698;
+  font-size: 0.95rem;
+}
+
+.footer {
+  border-top: 1px solid #f0f3f8;
+  padding: 22px 0 34px;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: min(1120px, calc(100% - 32px));
+  }
+
+  .hero {
+    padding: 52px 0 26px;
+  }
+
+  .portfolio {
+    padding: 26px 0 56px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
